@@ -1,0 +1,41 @@
+# === Qt / CMake 构建产物 ===
+build/
+Build/
+debug/
+release/
+Makefile
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.moc
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.qm
+*.pro.user*
+
+# === CMake 生成文件 ===
+CMakeCache.txt
+cmake_install.cmake
+CMakeFiles/
+compile_commands.json
+
+# === Qt Creator ===
+CMakeLists.txt.user
+*.autogen
+.qtcreator/
+
+# === IDE ===
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+
+# === 压缩包 ===
+*.zip
+*.7z
+*.rar
