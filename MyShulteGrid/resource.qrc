@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/sound">
+        <file>correct.wav</file>
+        <file>error.wav</file>
+    </qresource>
+</RCC>
